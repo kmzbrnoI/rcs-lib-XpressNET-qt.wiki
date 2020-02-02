@@ -31,3 +31,29 @@ komunikaci s centrálou pro řízení vlaků. Je možné tedy použít tyto var
 Tato knihovna umožňuje řídit tzv. _Accessorry dekodéry_, neboli _dekodéry
 příslušenství_. Výstupní dekodéry bývají připojeny k DCC, vstupní dekodéry
 (tzv. dekodéry zpětného hlášení) například ke sběrnici RS nebo S88.
+
+### Přidání do hJOPserveru
+
+Knihovna je od verze hJOPserveru v5 distribuována jako součást `zip` souboru
+serveru, není třeba ji speciálně instalovat. Knihovnu je možné načíst
+výběrem hJOPserver → horní menu → Řízení příslušenství (RCS) → Načíst knihovnu
+→ rcs-xn.dll. Při příštím zapnutí serveru se už načte tato knihovna.
+
+Po úspěšném načtení knihovny lze otevřít konfigurační okno knihovny pomocí
+klávesové zkratky Ctrl+D nebo volby hJOPserver → horní menu → Řízení
+příslušenství (RCS) → Nastavení. Tento návod bude nadále popisovat nastavení
+v konfiguračním okně knihovny.
+
+Knihovnu doporučujeme používat pouze s hJOPserverem verze 5 nebo vyšší.
+
+## Adresování
+
+Knihovna se mapuje do hJOPserveru tak, že _adresa modulu_ je u výstupního
+modulu DCC adresa (0–9999) a _port_ je `0` pro polohu `+` a `1 pro polohu `-`.
+Povolené volby pro výstupní _port_ jsou pouze 0 a 1.
+
+U vstupního modulu je _adresa modulu_ adresa modulu zpětného hlášení (0–255,
+resp. 1–256) a port je číslo vstupního portu (1–8).
+
+Konfigurace bloku výhybka v hJOPserveru pak může vypadat například takto:
+![Blok výhybka](https://hjop.kmz-brno.cz/assets/img/xn/hjop-turnout.png)
