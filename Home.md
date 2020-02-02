@@ -177,3 +177,7 @@ Tabulka všech návěstidel může vypadat například takto:
 ## FAQ
 
 Zatím žádné často kladené dotazy.
+
+## Seznam změn
+
+* 2. 1. 2020: vytvoření návodu.
