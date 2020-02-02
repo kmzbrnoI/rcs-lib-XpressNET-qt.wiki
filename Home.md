@@ -98,3 +98,7 @@ knihovna ho mezi aktivní moduly přidá. Tuto volbu je možné použít při
 zjišťování, které moduly vlastně na kolejišti máte. Adresy modulů se budou
 postupně objevovat v okně. Pro ostré nasazení knihovny doporučujeme tuto volbu
 nechat odtrhnutou.
+
+Tlačítko _Načíst původní_ přepíše obsah obou vstupních polí v záložce na
+původní stav. Na tlačítko _Uložit_ klikněte, když chcete změny provedené
+v okně uložit do paměti programu.
