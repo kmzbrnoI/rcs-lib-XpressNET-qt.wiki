@@ -166,4 +166,4 @@ tolik, kolik je _Počet výstupů_. Jako znak je možné použít:
  * `-`: výstup bude nastaven jakoby byla výhybka v poloze `-`.
  * `N`: tento výstup se nenastavuje
  * `1`: výstup bude nastaven tak, že se aktivují obě polohy výhybky.
- * `1`: výstup bude nastaven tak, že se deaktivují obě polohy výhybky.
+ * `0`: výstup bude nastaven tak, že se deaktivují obě polohy výhybky.
