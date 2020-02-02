@@ -23,23 +23,24 @@ osvětlení, rozpojovače, přejezdy, ... a snímat stav obsazení kolejových o
 a polohy výhybek. Knihovna se v hJOP používá jako _RCS knihovna_.
 
 Knihovna vyžaduje vlastní rozhraní k PC. hJOP vyžaduje druhé rozhraní pro
-komunikaci s centrálou pro řízení vlaků. Je možné tedy použít tyto varianty:
+komunikaci s centrálou pro řízení vlaků. Jsou možné tyto varianty:
 
- 1. Oddělené centrály pro řízení příslušenství a trakce. Každá centrála má
+ 1. Oddělené centrály pro řízení příslušenství a trakci. Každá centrála má
     vlastní LI.
  2. Jedna centrála pro řízení příslušenství i trakce. K centrále jsou připojena
     dvě LI, která v počítači tvoří dva různé COM porty.
 
-Tato knihovna umožňuje řídit tzv. _Accessorry dekodéry_, neboli _dekodéry
+Tato knihovna umožňuje řídit tzv. _accessorry dekodéry_, neboli _dekodéry
 příslušenství_. Výstupní dekodéry bývají připojeny k DCC, vstupní dekodéry
-(tzv. dekodéry zpětného hlášení) například ke sběrnici RS nebo S88.
+(někdy označovány jako _dekodéry zpětného hlášení_) například ke sběrnici RS
+nebo S88.
 
-### Přidání do hJOPserveru
+### Přidání knihovny do hJOPserveru
 
 Knihovna je od verze hJOPserveru v5 distribuována jako součást `zip` souboru
 serveru, není třeba ji speciálně instalovat. Knihovnu je možné načíst
 výběrem _hJOPserver → horní menu → Řízení příslušenství (RCS) → Načíst knihovnu
-→ rcs-xn.dll_. Při příštím zapnutí serveru se už načte tato knihovna.
+→ rcs-xn.dll_. Při příštím zapnutí serveru se znovu načte tato knihovna.
 
 Po úspěšném načtení knihovny lze otevřít konfigurační okno knihovny pomocí
 klávesové zkratky Ctrl+D nebo volby hJOPserver → horní menu → Řízení
@@ -63,8 +64,8 @@ Konfigurace bloku výhybka v hJOPserveru pak může vypadat například takto:
 ## Připojení
 
 Pro připojení k centrále je třeba nastavit knihovnu. Otevřete konfigurační okno
-knihovnu a vyberte záložku _Připojení_. Nastavte všechny položky podle
-použité centrály a použitého rozhraní k PC (tzv. LI).
+knihovny a vyberte záložku _Připojení_. Nastavte všechny položky podle
+použité centrály a použitého rozhraní k PC (tzv. _LI_).
 
 ![Nastavení knihovny – záložka
 Připojení](https://hjop.kmz-brno.cz/assets/img/xn/default.png)
