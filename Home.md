@@ -89,7 +89,7 @@ nemáte, bude start serveru trvat déle.
 
 Příklad konfigurace:
 ![Nastavení knihovny – záložka
-Aktivní porty](https://hjop.kmz-brno.z/assets/img/xn/active.png)
+Aktivní porty](https://hjop.kmz-brno.cz/assets/img/xn/active.png)
 
 Zatrhnutí _Skenovat aktivní vstupy_ způsobí, že jakmile dojde z centrály
 informace o změně stavu vstupu u modulu, který není zadán jako aktivní,
