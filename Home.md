@@ -49,7 +49,7 @@ Knihovnu doporučujeme používat pouze s hJOPserverem verze 5 nebo vyšší.
 ## Adresování
 
 Knihovna se mapuje do hJOPserveru tak, že _adresa modulu_ je u výstupního
-modulu DCC adresa (0–9999) a _port_ je `0` pro polohu `+` a `1` pro polohu `-`.
+modulu jeho adresa (0–1023) a _port_ je `0` pro polohu `+` a `1` pro polohu `-`.
 Povolené volby pro výstupní _port_ jsou pouze 0 a 1.
 
 U vstupního modulu je _adresa modulu_ adresa modulu zpětného hlášení (0–255,
@@ -76,4 +76,17 @@ důrazně doporučujeme ponechat zatrhnutá, pokud si nejste stoprocentně jisti
 tím, co děláte.
 
 _Nastavení návěstidel na STUJ po startu_ prodlouží zapínání serveru, zato
-však nastaví všechna návěstidla na návěst stůj.
+však nastaví všechna návěstidla na návěst stůj. Pokud jsou návěstidla nastavená
+na stůj po startu automaticky, není nutné tuto volbu zatrhávat.
+
+## Aktivní porty
+
+Obsah záložky _Aktivní porty_ je třeba vyplnit před připojením ke kolejišti.
+Zde vyplňte, jaké adresy výstupních dekodérů a modulů zpětného hlášení na
+kolejišti používáte. Vyplňte rozsahy přesně, protože hJOPserver po startu
+zjišťuje stav všech aktivních vstupů. Pokud zadáte vstupy, které na kolejišti
+nemáte, bude start serveru trvat déle.
+
+Příklad konfigurace:
+![Nastavení knihovny – záložka
+Aktivní porty](https://hjop.kmz-brno.z/assets/img/xn/active.png)
