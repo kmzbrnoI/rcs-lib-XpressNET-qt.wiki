@@ -90,3 +90,10 @@ nemáte, bude start serveru trvat déle.
 Příklad konfigurace:
 ![Nastavení knihovny – záložka
 Aktivní porty](https://hjop.kmz-brno.z/assets/img/xn/active.png)
+
+Zatrhnutí _Skenovat aktivní vstupy_ způsobí, že jakmile dojde z centrály
+informace o změně stavu vstupu u modulu, který není zadán jako aktivní,
+knihovna ho mezi aktivní moduly přidá. Tuto volbu je možné použít při
+zjišťování, které moduly vlastně na kolejišti máte. Adresy modulů se budou
+postupně objevovat v okně. Pro ostré nasazení knihovny doporučujeme tuto volbu
+nechat odtrhnutou.
