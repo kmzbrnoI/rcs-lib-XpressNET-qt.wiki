@@ -115,7 +115,7 @@ Po vyplnění této záložky by mělo být možné připojit se k centrále, v
 aktuální stav vstupů a výstupů a moci nastavit výstupy v Testeru:
 
 ![hJOPserver – stav RCS
-modulů](https://hjop.kmz-brno.cz/assets/img/xn/hjop-modules)
+modulů](https://hjop.kmz-brno.cz/assets/img/xn/hjop-modules.png)
 
 ## Návěstidla
 
@@ -129,14 +129,41 @@ zapnuté komunikaci.
 
 Návěstidla je možné provozovat ve dvou režimech:
 
- * Pokud je návěstidlo pouze dvoustavové na jednom výstupu (např. jednoduché
+1. Pokud je návěstidlo pouze dvoustavové na jednom výstupu (např. jednoduché
    mechanické), je možné v editaci bloku návěstidla v hJOPserveru vybrat
-   _Typ výstupu: 0/1_.
- * Pokud má návěstidlo víc návěstí, je třeba v editaci bloku návěstidla
+   _Typ výstupu: 0/1_. To je vše, dál už nemusíte číst.
+2. Pokud má návěstidlo víc návěstí, je třeba v editaci bloku návěstidla
    v hJOPserveru vybrat _Typ výstupu: S-Com_. Do _RCS modul_ se vyplňuje
    první adresa, kterou má návěstidlo a do _RCS port_ se vyplňuje `0`.
 
    Příklad:
 
    ![hJOPserver – editace bloku
-   návěstidla](https://hjop.kmz-brno.cz/assets/img/xn/hjop-signal)
+   návěstidla](https://hjop.kmz-brno.cz/assets/img/xn/hjop-signal.png)
+
+Pro návěstidla s více návěstmi je potřeba přiřadit, jakým návěstem odpovídá
+jaký stav výstupů. To se dělá právě v záložce _Návěstidla_ RCS knihovny.
+Vytvořte nové návěstidlo kliknutím na tlačítko _Přidat_. Je třeba vyplnit
+obsah okna.
+
+![Nové návěstidlo](https://hjop.kmz-brno.cz/assets/img/xn/signal.png)
+
+ * _Název návěstidla_: doporučujeme stejný, jako název bloku návěstidla v hJOP.
+ * _Virtuální hJOP modul_: zde je třeba zadat to stejné, co jste zadali do
+   _RCS modul_ u bloku návěstidla.
+ * _Adresa prvního DCC výstupu_: vyplní se automaticky.
+ * _Mapování vstupů_: zde se do tabulky zadává, jaký stav výstupů odpovídá jaké
+   návěsti.
+
+Tabulku je možné uložit jako šablonu a pak ji při editaci dalších návěstidel
+použít. Tabulka se pak předvyplní ze šablony.
+
+Při přidávání návěsti do pole vlevo od tlačítka _Přidat_ postupně zadáváte
+znaky, kde každý znak odpovídá stavu jednoho výstupů. Znaku musí být přesně
+tolik, kolik je _Počet výstupů_. Jako znak je možné použít:
+
+ * `+`: výstup bude nastaven jakoby byla výhybka v poloze `+`.
+ * `-`: výstup bude nastaven jakoby byla výhybka v poloze `-`.
+ * `N`: tento výstup se nenastavuje
+ * `1`: výstup bude nastaven tak, že se aktivují obě polohy výhybky.
+ * `1`: výstup bude nastaven tak, že se deaktivují obě polohy výhybky.
