@@ -49,7 +49,7 @@ Knihovnu doporučujeme používat pouze s hJOPserverem verze 5 nebo vyšší.
 ## Adresování
 
 Knihovna se mapuje do hJOPserveru tak, že _adresa modulu_ je u výstupního
-modulu DCC adresa (0–9999) a _port_ je `0` pro polohu `+` a `1 pro polohu `-`.
+modulu DCC adresa (0–9999) a _port_ je `0` pro polohu `+` a `1` pro polohu `-`.
 Povolené volby pro výstupní _port_ jsou pouze 0 a 1.
 
 U vstupního modulu je _adresa modulu_ adresa modulu zpětného hlášení (0–255,
