@@ -57,3 +57,23 @@ resp. 1–256) a port je číslo vstupního portu (1–8).
 
 Konfigurace bloku výhybka v hJOPserveru pak může vypadat například takto:
 ![Blok výhybka](https://hjop.kmz-brno.cz/assets/img/xn/hjop-turnout.png)
+
+## Připojení
+
+Pro připojení k centrále je třeba nastavit knihovnu. Otevřete konfigurační okno
+knihovnu a vyberte záložku _Připojení_. Nastavte všechny položky podle
+použité centrály a použitého rozhraní k PC (tzv. LI).
+
+![Nastavení knihovny – záložka
+Připojení](https://hjop.kmz-brno.cz/assets/img/xn/default.png)
+
+Políčka
+
+ * _Nejvýše jeden výstupní pin z dvojice může být aktivní_
+ * _Neodesílat stav, kdy by obě polohy výhybky měly být nekativní_
+
+důrazně doporučujeme ponechat zatrhnutá, pokud si nejste stoprocentně jisti
+tím, co děláte.
+
+_Nastavení návěstidel na STUJ po startu_ prodlouží zapínání serveru, zato
+však nastaví všechna návěstidla na návěst stůj.
