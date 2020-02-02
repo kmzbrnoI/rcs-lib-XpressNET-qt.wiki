@@ -6,12 +6,12 @@ Toto je návod pro použití RCS XpressNET knihovny v hJOP.
 
 ## Obsah
 
-* [Základní informace]()
-* [Adresování]()
-* [Připojení]()
-* [Aktivní porty]()
-* [Návěstidla]()
-* [FAQ]()
+* [Základní informace](#základní-informace)
+* [Adresování](#adresování)
+* [Připojení](#připojení)
+* [Aktivní porty](#aktivní-porty)
+* [Návěstidla](#návěstidla)
+* [FAQ](#faq)
 
 ## Základní informace
 
@@ -171,3 +171,7 @@ tolik, kolik je _Počet výstupů_. Jako znak je možné použít:
 Tabulka všech návěstidel může vypadat například takto:
 
 ![Tabulka všech návěstidel](https://hjop.kmz-brno.cz/assets/img/xn/signals.png)
+
+## FAQ
+
+Zatím žádné často kladené dotazy.
