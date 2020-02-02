@@ -1,4 +1,4 @@
-# RCS XpressNET knihovna pro hJOP
+# Návod pro použití RCS XpressNET knihovny pro hJOP
 
 **Tento návod zatím není hotový!**
 
