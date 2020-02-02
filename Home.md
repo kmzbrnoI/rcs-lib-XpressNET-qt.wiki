@@ -137,7 +137,7 @@ Návěstidla je možné provozovat ve dvou režimech:
    _Typ výstupu: 0/1_. To je vše, dál už nemusíte číst.
 2. Pokud má návěstidlo víc návěstí, je třeba v editaci bloku návěstidla
    v hJOPserveru vybrat _Typ výstupu: S-Com_. Do _RCS modul_ se vyplňuje
-   první adresa, kterou má návěstidlo a do _RCS port_ se vyplňuje `0`.
+   první adresa, kterou má dekodér návěstidla a do _RCS port_ se vyplňuje `0`.
 
    Příklad:
 
@@ -147,7 +147,7 @@ Návěstidla je možné provozovat ve dvou režimech:
 Pro návěstidla s více návěstmi je potřeba přiřadit, jakým návěstem odpovídá
 jaký stav výstupů. To se dělá právě v záložce _Návěstidla_ RCS knihovny.
 Vytvořte nové návěstidlo kliknutím na tlačítko _Přidat_. Je třeba vyplnit
-obsah okna.
+obsah okna:
 
 ![Nové návěstidlo](https://hjop.kmz-brno.cz/assets/img/xn/signal.png)
 
@@ -155,8 +155,8 @@ obsah okna.
  * _Virtuální hJOP modul_: zde je třeba zadat to stejné, co jste zadali do
    _RCS modul_ u bloku návěstidla.
  * _Adresa prvního DCC výstupu_: vyplní se automaticky.
- * _Mapování vstupů_: zde se do tabulky zadává, jaký stav výstupů odpovídá jaké
-   návěsti.
+ * _Mapování vstupů_: zde se do tabulky zadává, jaké návěsti odpovídá jaký stav
+   výstupů.
 
 Tabulku je možné uložit jako šablonu a pak ji při editaci dalších návěstidel
 použít. Tabulka se pak předvyplní ze šablony.
