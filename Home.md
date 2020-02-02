@@ -88,6 +88,7 @@ zjišťuje stav všech aktivních vstupů. Pokud zadáte vstupy, které na kolej
 nemáte, bude start serveru trvat déle.
 
 Příklad konfigurace:
+
 ![Nastavení knihovny – záložka
 Aktivní porty](https://hjop.kmz-brno.cz/assets/img/xn/active.png)
 
