@@ -1,7 +1,5 @@
 # Návod pro použití RCS XpressNET knihovny pro hJOP
 
-**Tento návod zatím není hotový!**
-
 Toto je návod pro použití [RCS XpressNET knihovny
 v hJOP](https://github.com/kmzbrnoI/rcs-lib-XpressNET-qt). Tento návod platí
 pro verzi knihovny 0.6 a vyšší.
