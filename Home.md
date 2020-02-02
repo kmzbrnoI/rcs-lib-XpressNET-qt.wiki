@@ -167,3 +167,7 @@ tolik, kolik je _Počet výstupů_. Jako znak je možné použít:
  * `N`: tento výstup se nenastavuje
  * `1`: výstup bude nastaven tak, že se aktivují obě polohy výhybky.
  * `0`: výstup bude nastaven tak, že se deaktivují obě polohy výhybky.
+
+Tabulka všech návěstidel může vypadat například takto:
+
+![Tabulka všech návěstidel](https://hjop.kmz-brno.cz/assets/img/xn/signals.png)
