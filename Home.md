@@ -159,7 +159,7 @@ Tabulku je možné uložit jako šablonu a pak ji při editaci dalších návěs
 použít. Tabulka se pak předvyplní ze šablony.
 
 Při přidávání návěsti do pole vlevo od tlačítka _Přidat_ postupně zadáváte
-znaky, kde každý znak odpovídá stavu jednoho výstupů. Znaku musí být přesně
+znaky, kde každý znak odpovídá stavu jednoho výstupu. Znaků musí být přesně
 tolik, kolik je _Počet výstupů_. Jako znak je možné použít:
 
  * `+`: výstup bude nastaven jakoby byla výhybka v poloze `+`.
