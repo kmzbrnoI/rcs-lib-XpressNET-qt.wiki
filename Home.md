@@ -36,8 +36,8 @@ příslušenství_. Výstupní dekodéry bývají připojeny k DCC, vstupní de
 
 Knihovna je od verze hJOPserveru v5 distribuována jako součást `zip` souboru
 serveru, není třeba ji speciálně instalovat. Knihovnu je možné načíst
-výběrem hJOPserver → horní menu → Řízení příslušenství (RCS) → Načíst knihovnu
-→ rcs-xn.dll. Při příštím zapnutí serveru se už načte tato knihovna.
+výběrem _hJOPserver → horní menu → Řízení příslušenství (RCS) → Načíst knihovnu
+→ rcs-xn.dll_. Při příštím zapnutí serveru se už načte tato knihovna.
 
 Po úspěšném načtení knihovny lze otevřít konfigurační okno knihovny pomocí
 klávesové zkratky Ctrl+D nebo volby hJOPserver → horní menu → Řízení
@@ -79,6 +79,12 @@ _Nastavení návěstidel na STUJ po startu_ prodlouží zapínání serveru, zat
 však nastaví všechna návěstidla na návěst stůj. Pokud jsou návěstidla nastavená
 na stůj po startu automaticky, není nutné tuto volbu zatrhávat.
 
+---
+
+Po vyplnění této záložky by mělo být možné připojit se k centrále:
+ * _hJOPserver → Řízení příslušenství (RCS) → Otevřít zařízení_ a pak
+ * _hJOPserver → Řízení příslušenství (RCS) → Zapnout komunikaci_.
+
 ## Aktivní porty
 
 Obsah záložky _Aktivní porty_ je třeba vyplnit před připojením ke kolejišti.
@@ -102,3 +108,35 @@ nechat odtrhnutou.
 Tlačítko _Načíst původní_ přepíše obsah obou vstupních polí v záložce na
 původní stav. Na tlačítko _Uložit_ klikněte, když chcete změny provedené
 v okně uložit do paměti programu.
+
+---
+
+Po vyplnění této záložky by mělo být možné připojit se k centrále, vidět
+aktuální stav vstupů a výstupů a moci nastavit výstupy v Testeru:
+
+![hJOPserver – stav RCS
+modulů](https://hjop.kmz-brno.cz/assets/img/xn/hjop-modules)
+
+## Návěstidla
+
+hJOP se k návěstidlům chová tak, jako by to byly výhybky. Pro řízení návěstidel
+lze použít libovolný dekodér návěstidel, který se řídí výhybkovými povely.
+Je možné ovládat návěstidla, jejichž světla jsou připojena přímo na výstupní
+porty dekodérů s přímým mapováním na adresy.
+
+Návěstidla se editují v záložce _Návěstidla_ a je možné je editovat i při
+zapnuté komunikaci.
+
+Návěstidla je možné provozovat ve dvou režimech:
+
+ * Pokud je návěstidlo pouze dvoustavové na jednom výstupu (např. jednoduché
+   mechanické), je možné v editaci bloku návěstidla v hJOPserveru vybrat
+   _Typ výstupu: 0/1_.
+ * Pokud má návěstidlo víc návěstí, je třeba v editaci bloku návěstidla
+   v hJOPserveru vybrat _Typ výstupu: S-Com_. Do _RCS modul_ se vyplňuje
+   první adresa, kterou má návěstidlo a do _RCS port_ se vyplňuje `0`.
+
+   Příklad:
+
+   ![hJOPserver – editace bloku
+   návěstidla](https://hjop.kmz-brno.cz/assets/img/xn/hjop-signal)
