@@ -202,3 +202,4 @@ Zatím žádné často kladené dotazy.
 ## Seznam změn
 
 * 2\. 1. 2020: vytvoření návodu.
+* 6\. 1. 2020: doplnění od Michala P.
