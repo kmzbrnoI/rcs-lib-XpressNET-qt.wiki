@@ -3,6 +3,7 @@
 Toto je návod pro použití [RCS XpressNET knihovny
 v hJOP](https://github.com/kmzbrnoI/rcs-lib-XpressNET-qt). Tento návod platí
 pro verzi knihovny 0.6 a vyšší.
+Otestována funkčnost na centrálách Lenz LZ100 a Paco's NanoX.
 
 ## Obsah
 
@@ -26,7 +27,9 @@ komunikaci s centrálou pro řízení vlaků. Jsou možné tyto varianty:
  1. Oddělené centrály pro řízení příslušenství a trakci. Každá centrála má
     vlastní LI.
  2. Jedna centrála pro řízení příslušenství i trakce. K centrále jsou připojena
-    dvě LI, která v počítači tvoří dva různé COM porty.
+    dvě LI, která v počítači tvoří dva různé COM porty. Jedno LI bývá často zabudováno přímo
+    v centrále, pak je potřeba použít jedno samostarné LI. Je nutné aby každé LI mělo
+    svoji unikátní adresu na sběrnici XpressNET.
 
 Tato knihovna umožňuje řídit tzv. _accessorry dekodéry_, neboli _dekodéry
 příslušenství_. Výstupní dekodéry bývají připojeny k DCC, vstupní dekodéry
@@ -49,20 +52,28 @@ Knihovnu doporučujeme používat pouze s hJOPserverem verze 5 nebo vyšší.
 
 ## Adresování
 
-Knihovna se mapuje do hJOPserveru tak, že _adresa modulu_ je u výstupního
+Předpokládá se, že každý výstup má na dekodéru příslušenstvý 2 výstupní svorky označené (+ a -).
+Knihovna se mapuje do hJOPserveru tak, že _adresa výstupu_ je u výstupního
 modulu jeho adresa (0–1023) a _port_ je `0` pro polohu `+` a `1` pro polohu `-`.
 Povolené volby pro výstupní _port_ jsou pouze 0 a 1.
+Nekterým dekodérům se může nastavovat adresa dekodéru jako celku. XpressNET knihovna
+tyto adresy dekodéru nepoužívá. Vždy se uvádí adresa konkrétního výstupu.
 
 U vstupního modulu je _adresa modulu_ adresa modulu zpětného hlášení (0–255,
-resp. 1–256) a port je číslo vstupního portu (1–8).
+resp. 1–256) a port je číslo vstupního portu/svorky (číslováno 1–8).
 
 Konfigurace bloku výhybka v hJOPserveru pak může vypadat například takto:
 ![Blok výhybka](https://hjop.kmz-brno.cz/assets/img/xn/hjop-turnout.png)
+Výhybka je připojena k 4. výstupu dekodéru příslušenství s adresou 6 (adresu dekodéru nekteří výrobci neuvání přímo).
+Základní polohy vyhýbky se dosáhne aktivací výstupu označeného jako - (tedy polohy jsou pačně než popisky na dekodéru).
+Snímaní polohy je připojeno přes 5. a 6. vstupní svorku na kodéru vstupů s adresou 79.
+
+Výrobce Lenz doporučuje vstupním modulům přidělovat adresy 64 a výše. Některé centrály na nizšších adresách vstupů očekávají kombinované vstupně/výstupně dekodéry na vyhýbky a může pak docházet k nechtěnému ovlivňování výstupních a vstupních povelů.
 
 ## Připojení
 
 Pro připojení k centrále je třeba nastavit knihovnu. Otevřete konfigurační okno
-knihovny a vyberte záložku _Připojení_. Nastavte všechny položky podle
+knihovny (Řízení příslušenství (RCS) → Nastavení) a vyberte záložku _Připojení_. Nastavte všechny položky podle
 použité centrály a použitého rozhraní k PC (tzv. _LI_).
 
 ![Nastavení knihovny – záložka
@@ -71,7 +82,7 @@ Připojení](https://hjop.kmz-brno.cz/assets/img/xn/default.png)
 Políčka
 
  * _Nejvýše jeden výstupní pin z dvojice může být aktivní_
- * _Neodesílat stav, kdy by obě polohy výhybky měly být nekativní_
+ * _Neodesílat stav, kdy by obě polohy výhybky měly být neaktivní_
 
 důrazně doporučujeme ponechat zatrhnutá, pokud si nejste stoprocentně jisti
 tím, co děláte.
@@ -82,8 +93,9 @@ na stůj po startu automaticky, není nutné tuto volbu zatrhávat.
 
 ---
 
-Po vyplnění této záložky by mělo být možné připojit se k centrále:
- * _hJOPserver → Řízení příslušenství (RCS) → Otevřít zařízení_ a pak
+Po vyplnění této záložky lze otestovat funkční komunikaci s centrálou:
+ * _hJOPserver → Řízení příslušenství (RCS) → Otevřít zařízení_
+  a pak
  * _hJOPserver → Řízení příslušenství (RCS) → Zapnout komunikaci_.
 
 ## Aktivní porty
@@ -122,7 +134,7 @@ modulů](https://hjop.kmz-brno.cz/assets/img/xn/hjop-modules.png)
 
 hJOP se k návěstidlům chová tak, jako by to byly výhybky. Pro řízení návěstidel
 lze použít libovolný dekodér návěstidel, který se řídí výhybkovými povely.
-Je možné ovládat návěstidla, jejichž světla jsou připojena přímo na výstupní
+Je také možné ovládat návěstidla, jejichž světla jsou připojena přímo na výstupní
 porty dekodérů s přímým mapováním na adresy.
 
 Návěstidla se editují v záložce _Návěstidla_ a je možné je editovat i při
@@ -132,7 +144,7 @@ Návěstidla je možné provozovat ve dvou režimech:
 
 1. Pokud je návěstidlo pouze dvoustavové na jednom výstupu (např. jednoduché
    mechanické), je možné v editaci bloku návěstidla v hJOPserveru vybrat
-   _Typ výstupu: 0/1_. To je vše, dál už nemusíte číst.
+   _Typ výstupu: 0/1_. To je vše.
 2. Pokud má návěstidlo víc návěstí, je třeba v editaci bloku návěstidla
    v hJOPserveru vybrat _Typ výstupu: S-Com_. Do _RCS modul_ se vyplňuje
    první adresa, kterou má dekodér návěstidla a do _RCS port_ se vyplňuje `0`.
