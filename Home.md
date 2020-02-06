@@ -52,29 +52,38 @@ Knihovnu doporučujeme používat pouze s hJOPserverem verze 5 nebo vyšší.
 
 ## Adresování
 
-Předpokládá se, že každý výstup má na dekodéru příslušenstvý 2 výstupní svorky označené (+ a -).
+Předpokládá se, že každý výstup má na dekodéru příslušenství 2 výstupní svorky
+označené (`+` a `-`).
 Knihovna se mapuje do hJOPserveru tak, že _adresa výstupu_ je u výstupního
 modulu jeho adresa (0–1023) a _port_ je `0` pro polohu `+` a `1` pro polohu `-`.
 Povolené volby pro výstupní _port_ jsou pouze 0 a 1.
-Nekterým dekodérům se může nastavovat adresa dekodéru jako celku. XpressNET knihovna
-tyto adresy dekodéru nepoužívá. Vždy se uvádí adresa konkrétního výstupu.
+Některým dekodérům se může nastavovat adresa dekodéru jako celku. XpressNET
+knihovna tyto adresy dekodéru nepoužívá. Vždy se uvádí adresa konkrétního
+výstupu.
 
 U vstupního modulu je _adresa modulu_ adresa modulu zpětného hlášení (0–255,
 resp. 1–256) a port je číslo vstupního portu/svorky (číslováno 1–8).
 
 Konfigurace bloku výhybka v hJOPserveru pak může vypadat například takto:
 ![Blok výhybka](https://hjop.kmz-brno.cz/assets/img/xn/hjop-turnout.png)
-Výhybka je připojena k 4. výstupu dekodéru příslušenství s adresou 6 (adresu dekodéru nekteří výrobci neuvání přímo).
-Základní polohy vyhýbky se dosáhne aktivací výstupu označeného jako - (tedy polohy jsou pačně než popisky na dekodéru).
-Snímaní polohy je připojeno přes 5. a 6. vstupní svorku na kodéru vstupů s adresou 79.
 
-Výrobce Lenz doporučuje vstupním modulům přidělovat adresy 64 a výše. Některé centrály na nizšších adresách vstupů očekávají kombinované vstupně/výstupně dekodéry na vyhýbky a může pak docházet k nechtěnému ovlivňování výstupních a vstupních povelů.
+Výhybka je připojena ke 4. výstupu dekodéru příslušenství s adresou 6 (adresu
+dekodéru někteří výrobci neuvádí přímo). Základní polohy výhybky se dosáhne
+aktivací výstupu označeného jako `-` (tedy polohy jsou opačně než popisky na
+dekodéru). Snímaní polohy je připojeno přes 5. a 6. vstupní svorku na dekodéru
+vstupů s adresou 79.
+
+Výrobce Lenz doporučuje vstupním modulům přidělovat adresy 64 a výše. Některé
+centrály na nižších adresách vstupů očekávají kombinované vstupně/výstupní
+dekodéry na výhybky a může pak docházet k nechtěnému ovlivňování výstupních a
+vstupních povelů.
 
 ## Připojení
 
 Pro připojení k centrále je třeba nastavit knihovnu. Otevřete konfigurační okno
-knihovny (Řízení příslušenství (RCS) → Nastavení) a vyberte záložku _Připojení_. Nastavte všechny položky podle
-použité centrály a použitého rozhraní k PC (tzv. _LI_).
+knihovny (_Řízení příslušenství (RCS) → Nastavení_) a vyberte záložku
+_Připojení_. Nastavte všechny položky podle použité centrály a použitého
+rozhraní k PC (tzv. _LI_).
 
 ![Nastavení knihovny – záložka
 Připojení](https://hjop.kmz-brno.cz/assets/img/xn/default.png)
@@ -93,7 +102,8 @@ na stůj po startu automaticky, není nutné tuto volbu zatrhávat.
 
 ---
 
-Po vyplnění této záložky lze otestovat funkční komunikaci s centrálou:
+Po vyplnění této záložky lze otestovat funkční komunikaci s centrálou:
+
  * _hJOPserver → Řízení příslušenství (RCS) → Otevřít zařízení_
   a pak
  * _hJOPserver → Řízení příslušenství (RCS) → Zapnout komunikaci_.
