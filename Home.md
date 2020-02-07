@@ -131,7 +131,7 @@ nechat odtrhnutou.
 Tlačítko _Načíst původní_ přepíše obsah obou vstupních polí v záložce na
 původní stav. Na tlačítko _Uložit_ klikněte, když chcete změny provedené
 v okně uložit do paměti programu.
-
+**
 ---
 
 Po vyplnění této záložky by mělo být možné připojit se k centrále, vidět
@@ -190,6 +190,23 @@ tolik, kolik je _Počet výstupů_. Jako znak je možné použít:
  * `N`: tento výstup se nenastavuje
  * `1`: výstup bude nastaven tak, že se aktivují obě polohy výhybky.
  * `0`: výstup bude nastaven tak, že se deaktivují obě polohy výhybky.
+
+**Příklad:** pro návěstidlo, které je zapojeno tak, že každé světlo je jeden
+výhybkový výstup takto:
+
+ * červené světlo na adrese 100+,
+ * zelené světlo na adrese 101+,
+ * bílé světlo na adrese 102+,
+
+může vypadat konfigurace takto:
+
+ * Virtuální hJOP modul, adresa první DCC výstupu: 100
+ * Počet výstupů: 3
+ * Návěst: _stůj/posun zakázán_; stav výstupů = `+--`
+ * Návěst: _volno_; stav výstupů = `-+-`
+ * Návěst: _dovolen zajištěný posun_; stav výstupů = `--+`
+ * Bude nutné doplnit všechny další návěstí mimo opakovacích, protože
+   hJOP je používá (nastavit _výstrahu_ na zelené světlo atp.)
 
 Tabulka všech návěstidel může vypadat například takto:
 
