@@ -207,6 +207,9 @@ může vypadat konfigurace takto:
  * Návěst: _dovolen zajištěný posun_; stav výstupů = `--+`
  * Bude nutné doplnit všechny další návěstí mimo opakovacích, protože
    hJOP je používá (nastavit _výstrahu_ na zelené světlo atp.)
+ * U takto jednoduše zapojeného návěstidla nelze nastavit kmitající návěsti
+   (např. _přivolávací návěst_). Pro vysvícení těchto návěstí je nutné pořídit
+   dekodér, který je podporuje.
 
 Tabulka všech návěstidel může vypadat například takto:
 
