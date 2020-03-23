@@ -131,7 +131,7 @@ nechat odtrhnutou.
 Tlačítko _Načíst původní_ přepíše obsah obou vstupních polí v záložce na
 původní stav. Na tlačítko _Uložit_ klikněte, když chcete změny provedené
 v okně uložit do paměti programu.
-**
+
 ---
 
 Po vyplnění této záložky by mělo být možné připojit se k centrále, vidět
