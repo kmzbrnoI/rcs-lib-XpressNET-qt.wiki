@@ -217,9 +217,18 @@ Tabulka všech návěstidel může vypadat například takto:
 
 ## FAQ
 
-Zatím žádné často kladené dotazy.
+### Je lepší použít jednu centrálu a 2 LI nebo 2 centrály?
+
+Použít 1 DCC centrálu a 2 LI je rozhodně levnější, proto bych tento přístup doporučil.
+Ale pouze za podmínky: **DCC z centrály je připojeno do kolejí přes další
+zesilovače, které nepropagují zkrat do centrály**. Příslušenství (např.
+přestavníky výhybek) je pak připojeno buď přes jiný zesilovač nebo přímo do
+centrály. Jde o to, aby v momentě, kdy nastane v kolejích zkrat, šlo přestavit
+výhybky a tím se zkratu zbavit. Centrála tedy nesmí v případě zkratu vypnout DCC
+signál do dekodéru přestavníků.
 
 ## Seznam změn
 
 * 2\. 1. 2020: vytvoření návodu.
 * 6\. 1. 2020: doplnění od Michala P.
+* 3\. 2. 2021: přidána otázka o 2 LI do FAQ
