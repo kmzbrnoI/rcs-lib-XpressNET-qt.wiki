@@ -2,7 +2,7 @@
 
 Toto je návod pro použití [RCS XpressNET knihovny
 v hJOP](https://github.com/kmzbrnoI/rcs-lib-XpressNET-qt). Tento návod platí
-pro verzi knihovny 0.6 a vyšší.
+pro verzi knihovny 1.3 a vyšší.
 Otestována funkčnost na centrálách Lenz LZ100 a Paco's NanoX.
 
 ## Obsah
@@ -88,14 +88,6 @@ rozhraní k PC (tzv. _LI_).
 ![Nastavení knihovny – záložka
 Připojení](https://hjop.kmz-brno.cz/assets/img/xn/default.png)
 
-Políčka
-
- * _Nejvýše jeden výstupní pin z dvojice může být aktivní_
- * _Neodesílat stav, kdy by obě polohy výhybky měly být neaktivní_
-
-důrazně doporučujeme ponechat zatrhnutá, pokud si nejste stoprocentně jisti
-tím, co děláte.
-
 _Nastavení návěstidel na STUJ po startu_ prodlouží zapínání serveru, zato
 však nastaví všechna návěstidla na návěst stůj. Pokud jsou návěstidla nastavená
 na stůj po startu automaticky, není nutné tuto volbu zatrhávat.
@@ -139,6 +131,15 @@ aktuální stav vstupů a výstupů a moci nastavit výstupy v Testeru:
 
 ![hJOPserver – stav RCS
 modulů](https://hjop.kmz-brno.cz/assets/img/xn/hjop-modules.png)
+
+## Binární výstupy
+
+V záložce *Binrní výstupy* je možné vyjmenovat adresy výstupů, které mají být řízeny
+striktně v režimu `10` / `01`. Pokud hJOP vyšle povel k deaktivaci jedné polohy výstupu,
+je automaticky aktivována poloha druhá, stav `00` není možný.
+
+Striktně binární výstupy je vhodné využít například pro řízení výstupů skrze hJOP blok IO.
+Pro řízení výhybek nebo návěstidel nejsou striktně binární výstupy vhodné.
 
 ## Návěstidla
 
@@ -232,3 +233,4 @@ signál do dekodéru přestavníků.
 * 2\. 1. 2020: vytvoření návodu.
 * 6\. 1. 2020: doplnění od Michala P.
 * 3\. 2. 2021: přidána otázka o 2 LI do FAQ
+* 24\. 7. 2023: přidána kapitola *Binární výstupy*, odstraněny volby v záložce *Připojení*
