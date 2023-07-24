@@ -11,6 +11,7 @@ Otestována funkčnost na centrálách Lenz LZ100 a Paco's NanoX.
 * [Adresování](#adresování)
 * [Připojení](#připojení)
 * [Aktivní porty](#aktivní-porty)
+* [Binární výstupy](#binární-výstupy)
 * [Návěstidla](#návěstidla)
 * [FAQ](#faq)
 
